@@ -1,0 +1,36 @@
+export const PLAYER_POSITIONS = {
+  soccer: [
+    { slug: 'goalkeeper', name: 'Goleiro' },
+    { slug: 'right_back', name: 'Lateral Direito' },
+    { slug: 'left_back', name: 'Lateral Esquerdo' },
+    { slug: 'center_back', name: 'Zagueiro' },
+    { slug: 'defensive_midfielder', name: 'Volante' },
+    { slug: 'central_midfielder', name: 'Meio-campista Central' },
+    { slug: 'attacking_midfielder', name: 'Meia Ofensivo' },
+    { slug: 'right_winger', name: 'Ponta Direita' },
+    { slug: 'left_winger', name: 'Ponta Esquerda' },
+    { slug: 'forward', name: 'Atacante' },
+    { slug: 'striker', name: 'Centroavante' },
+  ],
+  futsal: [
+    { slug: 'goalkeeper', name: 'Goleiro' },
+    { slug: 'fixed_defender', name: 'Fixo' },
+    { slug: 'winger', name: 'Ala' },
+    { slug: 'pivot', name: 'Pivô' },
+  ],
+  beach_soccer: [
+    { slug: 'goalkeeper', name: 'Goleiro' },
+    { slug: 'defender', name: 'Defensor' },
+    { slug: 'midfielder', name: 'Meio-campista' },
+    { slug: 'forward', name: 'Atacante' },
+  ],
+  seven_side_soccer: [
+    { slug: 'goalkeeper', name: 'Goleiro' },
+    { slug: 'right_back', name: 'Lateral Direito' },
+    { slug: 'left_back', name: 'Lateral Esquerdo' },
+    { slug: 'center_back', name: 'Zagueiro' },
+    { slug: 'midfielder', name: 'Meio-campista' },
+    { slug: 'winger', name: 'Ala' },
+    { slug: 'forward', name: 'Atacante' },
+  ],
+};
